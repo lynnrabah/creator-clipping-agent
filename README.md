@@ -4,11 +4,9 @@ A Python tool for clipping campaigns: it screens creator profiles against a camp
 
 **Status:** prototype with limited real use. Built December 2026 by Lynn Rabah, with AI assistance (Claude Code).
 
-![Flow diagram](Diagram.png)
-
 ## What it does
 1. Reads the campaign message and leads from a web portal (Playwright).
-2. Judges relevance from video thumbnails, with captions and language detection as fallback.
+2. Writes keywords for each campaign, then judges relevance from video thumbnails, with captions and language detection as fallback.
 3. Sends the message or a comment through the TikTok app (ADB, uiautomator2).
 4. Records the result, takes screenshots and sends Discord alerts.
 
@@ -19,7 +17,7 @@ Workflow design, setup, testing, screening and account rules, debugging reports.
 
 ## What I learned
 - Test the riskiest assumption first.
-- The platform blocked the campaign message on every account that tried it: working code is not the same as a working product.
+- In one run the platform blocked the campaign message on every account that tried it: working code is not the same as a working product.
 - Retrying a blocked message from other accounts spreads the risk. I would stop instead.
 
 ## Notes
