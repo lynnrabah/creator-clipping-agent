@@ -6,13 +6,13 @@ A Python tool for clipping campaigns: it screens creator profiles against a camp
 
 ![Flow diagram](Diagram.png)
 
-![Run in terminal](1.png)
+![Run in terminal](1.jpeg)
 
-![Results](2.png)
+![Results](2.jpeg)
 
-![Discord](3.png)
+![Discord](3.jpeg)
 
-[Demo video](video.mp4)
+[Demo video](Video.mp4)
 
 ## What it does
 1. Reads the campaign message and leads from a web portal (Playwright).
