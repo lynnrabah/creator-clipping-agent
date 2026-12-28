@@ -4,6 +4,16 @@ A Python tool for clipping campaigns: it screens creator profiles against a camp
 
 **Status:** prototype with limited real use. Built December 2026 by Lynn Rabah, with AI assistance (Claude Code).
 
+![Flow diagram](Diagram.png)
+
+![Run in terminal](1.jpeg)
+
+![Results](2.jpeg)
+
+![Discord](3.jpeg)
+
+[Demo video](Video.mp4)
+
 ## What it does
 1. Reads the campaign message and leads from a web portal (Playwright).
 2. Writes keywords for each campaign, then judges relevance from video thumbnails and video frames, with captions as the last resort.
